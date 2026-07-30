@@ -1,5 +1,6 @@
 import { CheckCircle, PenBox, Trash2, Undo2 } from "lucide-react";
 import Button from "./global/Button";
+import Typography from "./global/Typography";
 function TodoItem({ todo }) {
   const isCompleted = todo.completed;
 
@@ -11,11 +12,13 @@ function TodoItem({ todo }) {
     <li
       className={`flex justify-between items-center py-7 px-5  ${completedClass}`}
     >
-      <span
-        className={`text-2xl  mr-2  ${isCompleted ? "line-through" : null}`}
+      <Typography
+        size="2xl"
+        color="black"
+        className={`mr-2  ${isCompleted ? "line-through" : ""}`}
       >
         {todo.title}
-      </span>
+      </Typography>
       <div className="flex justify-center items-center gap-2">
         <Button size="sm" icon={isCompleted ? <Undo2 /> : <CheckCircle />}>
           {isCompleted ? "Undo" : "Completed"}

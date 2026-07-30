@@ -46,7 +46,7 @@ function Button({
       onClick={handleClick}
       className={`flex items-center gap-2 ${classSize} ${classColor}`}
     >
-      {isLoading ? <Loader /> : icon}
+      {isLoading ? <Loader className="animate-spin" /> : icon && icon}
       {children}
     </button>
   );
